@@ -1,0 +1,18 @@
+# Secrets : ne jamais les envoyer
+config.py
+*.session
+*.session-journal
+.env*
+mt5/signauxor_start.ini
+
+# Données locales
+bot.log
+etat_signaux.json
+sauvegarde/
+
+# Fichiers générés
+__pycache__/
+*.pyc
+*.ex5
+.venv/
+.DS_Store
